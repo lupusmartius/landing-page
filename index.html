@@ -6,11 +6,329 @@
       name="viewport"
       content="width=device-width, initial-scale=1.0"
     />
-    <title>Landing Page</title>
-    <script type="module" crossorigin src="/landing-page/assets/index-dtCr7tVM.js"></script>
-    <link rel="stylesheet" crossorigin href="/landing-page/assets/index-TZrNw7dA.css">
+    <title>Nothing Phone - Landing</title>
+    <meta
+      name="description"
+      content="Minimal, monochrome landing page inspired by Nothing."
+    />
+    <script type="module" crossorigin src="/landing-page/assets/index-CVgutlWz.js"></script>
+    <link rel="stylesheet" crossorigin href="/landing-page/assets/index-DZw8SriL.css">
   </head>
   <body>
-    <h1>Landing Page</h1>
+    <a
+      class="skip-link"
+      href="#main"
+    >
+      Skip to content
+    </a>
+
+    <header class="header">
+      <div class="header__container container">
+        <a
+          class="header__logo"
+          href="#top"
+          aria-label="Nothing home"
+        >
+          Nothing
+        </a>
+
+        <nav
+          class="header__nav"
+          aria-label="Primary"
+        >
+          <a
+            class="header__link"
+            href="#features"
+          >
+            Features
+          </a>
+          <a
+            class="header__link"
+            href="#product"
+          >
+            Product
+          </a>
+          <a
+            class="header__link"
+            href="#about"
+          >
+            About
+          </a>
+          <a
+            class="header__link"
+            href="#contact"
+          >
+            Contact
+          </a>
+        </nav>
+
+        <a
+          class="button button--ghost header__cta"
+          href="#product"
+        >
+          Explore
+        </a>
+      </div>
+    </header>
+
+    <main
+      class="page"
+      id="main"
+    >
+      <div id="top"></div>
+
+      <section
+        class="hero"
+        aria-labelledby="hero-title"
+      >
+        <div class="hero__container container">
+          <div class="hero__content">
+            <p class="hero__tag">Minimal tech • Monochrome • Future</p>
+            <h1
+              class="hero__title"
+              id="hero-title"
+            >
+              Nothing Phone
+            </h1>
+            <p class="hero__subtitle">
+              A calm device for a noisy world — transparent design, glyph light language,
+              and clean performance.
+            </p>
+
+            <div class="hero__actions">
+              <a
+                class="button button--primary"
+                href="#product"
+              >
+                Get the feel
+              </a>
+              <a
+                class="button button--ghost"
+                href="#features"
+              >
+                See features
+              </a>
+            </div>
+          </div>
+
+          <div
+            class="hero__visual"
+            aria-hidden="true"
+          >
+            <div class="glyph">
+              <div class="glyph__ring glyph__ring--a"></div>
+              <div class="glyph__ring glyph__ring--b"></div>
+              <div class="glyph__ring glyph__ring--c"></div>
+              <div class="glyph__line glyph__line--a"></div>
+              <div class="glyph__line glyph__line--b"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="features"
+        id="features"
+        aria-labelledby="features-title"
+      >
+        <div class="features__container container">
+          <div class="section-head">
+            <h2
+              class="section-head__title"
+              id="features-title"
+            >
+              Features
+            </h2>
+            <p class="section-head__text">Designed to be seen. Built to be used.</p>
+          </div>
+
+          <div class="features__grid">
+            <article class="feature-card">
+              <div
+                class="feature-card__icon"
+                aria-hidden="true"
+              >
+                ◌
+              </div>
+              <h3 class="feature-card__title">Transparent design</h3>
+              <p class="feature-card__text">
+                Honest materials and clean geometry — no extra noise, just the craft.
+              </p>
+            </article>
+
+            <article class="feature-card">
+              <div
+                class="feature-card__icon"
+                aria-hidden="true"
+              >
+                ⟡
+              </div>
+              <h3 class="feature-card__title">Glyph interface</h3>
+              <p class="feature-card__text">
+                Light patterns that communicate quietly: calls, timers, alerts — at a
+                glance.
+              </p>
+            </article>
+
+            <article class="feature-card">
+              <div
+                class="feature-card__icon"
+                aria-hidden="true"
+              >
+                ▣
+              </div>
+              <h3 class="feature-card__title">Premium sound</h3>
+              <p class="feature-card__text">
+                Tuned speakers for crisp detail and warm bass — balanced for everyday
+                listening.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="product"
+        id="product"
+        aria-labelledby="product-title"
+      >
+        <div class="product__container container">
+          <div class="product__grid">
+            <div class="product__media">
+              <div
+                class="product__image"
+                role="img"
+                aria-label="Product image placeholder"
+              ></div>
+            </div>
+
+            <div class="product__content">
+              <h2
+                class="product__title"
+                id="product-title"
+              >
+                Built around clarity.
+              </h2>
+              <p class="product__text">
+                A minimalist interface, a confident silhouette, and a glyph system that
+                speaks in light. Nothing extra — everything intentional.
+              </p>
+
+              <ul class="product__list">
+                <li class="product__item">OLED display with deep blacks</li>
+                <li class="product__item">Glyph lights for quiet notifications</li>
+                <li class="product__item">Lightweight shell, precise edges</li>
+              </ul>
+
+              <div class="product__actions">
+                <a
+                  class="button button--primary"
+                  href="#contact"
+                >
+                  Get updates
+                </a>
+                <a
+                  class="button button--ghost"
+                  href="#about"
+                >
+                  Learn more
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="about"
+        id="about"
+        aria-labelledby="about-title"
+      >
+        <div class="about__container container">
+          <div class="section-head">
+            <h2
+              class="section-head__title"
+              id="about-title"
+            >
+              About
+            </h2>
+            <p class="section-head__text">Technology should feel calm.</p>
+          </div>
+
+          <div class="about__content">
+            <p class="about__text">
+              Nothing is a design-first brand. We cut through clutter with products that
+              feel simple, purposeful, and a little bit futuristic — so the experience
+              stays, and the noise disappears.
+            </p>
+
+            <div class="about__stats">
+              <div class="stat">
+                <p class="stat__value">01</p>
+                <p class="stat__label">Design language</p>
+              </div>
+              <div class="stat">
+                <p class="stat__value">∞</p>
+                <p class="stat__label">Less distraction</p>
+              </div>
+              <div class="stat">
+                <p class="stat__value">24/7</p>
+                <p class="stat__label">Everyday clarity</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="contact"
+        id="contact"
+        aria-labelledby="contact-title"
+      >
+        <div class="contact__container container">
+          <div class="contact__card">
+            <div class="contact__copy">
+              <h2
+                class="contact__title"
+                id="contact-title"
+              >
+                Contact
+              </h2>
+              <p class="contact__text">
+                Partnerships, press, or product questions — send a message.
+              </p>
+              <a
+                class="contact__email"
+                href="mailto:hello@nothing.tech"
+              >
+                hello@nothing.tech
+              </a>
+            </div>
+
+            <div class="contact__actions">
+              <a
+                class="button button--primary"
+                href="mailto:hello@nothing.tech?subject=Nothing%20Phone%20Landing"
+              >
+                Email us
+              </a>
+              <a
+                class="button button--ghost"
+                href="#top"
+              >
+                Back to top
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer__container container">
+        <p class="footer__logo">Nothing</p>
+        <p class="footer__copy">© 2026 Nothing • Minimal landing concept</p>
+      </div>
+    </footer>
   </body>
 </html>
