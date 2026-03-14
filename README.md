@@ -4,7 +4,7 @@ Responsive landing page built with HTML, SCSS and BEM methodology.
 
 ## Demo
 
-https://github.com/lupusmartius/landing-page
+https://lupusmartius.github.io/landing-page/
 
 ## Technologies
 
